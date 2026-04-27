@@ -1,0 +1,20 @@
+# Next.js
+.next/
+out/
+
+# Node
+node_modules/
+
+# Build artifacts that can be regenerated from scripts
+# (keep lib/data/*.json — these are committed as source-of-truth)
+
+# OS
+.DS_Store
+
+# Env
+.env
+.env.local
+.env*.local
+
+# TypeScript
+tsconfig.tsbuildinfo
